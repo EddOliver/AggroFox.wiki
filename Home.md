@@ -12,7 +12,7 @@ Sigfox is rolling out the first global IoT network to listen to billions of obje
 
 Arduino is an open source hardware and software platform, based on a simple board with inputs and outputs, analog and digital, in a development environment that is based on the programming language Processing. That is, an open source platform for prototypes.
 
-![Arduinoimg](https://www.freeiconspng.com/uploads/arduino-icon-1.png)
+![Arduinoimg](https://www.arduino.cc/en/uploads/Trademark/ArduinoCommunityLogo.png)
 
 # Pycom:
 
