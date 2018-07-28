@@ -2,7 +2,27 @@ Welcome to the AggroFox wiki!
 
 ![Agrofox_Logo](https://image.ibb.co/krATKT/agrofoxlogo.png)
 
+# Sigfox Technology:
+
+Sigfox is rolling out the first global IoT network to listen to billions of objects broadcasting data, without the need to establish and maintain network connections (like GSM, Wifi, or Bluetooth). This unique approach in the world of wirelessconnectivity, where there is no signaling overhead, a compact and optimized protocol, and where objectsare not attached to the network. 
+
+![SigfoxIMG](https://cdn0-techbang.pixfs.net/system/excerpt_images/50133/original/64994c166b934fb1754ee0542bab7489.jpg?1490683136)
+
+# Arduino:
+
+Arduino is an open source hardware and software platform, based on a simple board with inputs and outputs, analog and digital, in a development environment that is based on the programming language Processing. That is, an open source platform for prototypes.
+
+![Arduinoimg](https://www.freeiconspng.com/uploads/arduino-icon-1.png)
+
+# Pycom:
+
+The Pycom board are individuals who in one way or another help us get to where we have set out to go. They have long-term deep expertise in their field and form an important part of our decision making process.
+
+![Pycomimg](https://pycom.io/wp-content/uploads/2015/10/PycomR-Logo_08May16_GoInvent_White-5.png)
+
 # References:
+
+Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
 
 Info for the photon and Node RED: https://tech.scargill.net/enter-the-photon/
 
