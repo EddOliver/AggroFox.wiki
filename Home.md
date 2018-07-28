@@ -20,6 +20,12 @@ The Pycom board are individuals who in one way or another help us get to where w
 
 ![Pycomimg](https://pycom.io/wp-content/uploads/2015/10/PycomR-Logo_08May16_GoInvent_White-5.png)
 
+# Bluemix:
+
+The IBM Cloud has been built to help you solve problems and advance opportunities in a world flush with data. Whether it’s data you possess, data outside your firewall, or data that’s coming, the IBM Cloud helps you protect it, move it, integrate it and unlock intelligence from it — giving you what it takes to prevail in a competitive market.
+
+![IBMimg](http://easynube.co.uk/wp-content/uploads/2016/12/Bluemix-logo.png)
+
 # References:
 
 Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
