@@ -2,7 +2,7 @@ Welcome to the AggroFox wiki!
 
 ![Agrofox_Logo](https://image.ibb.co/krATKT/agrofoxlogo.png)
 
-# Sigfox Technology:
+# Sigfox:
 
 Sigfox is rolling out the first global IoT network to listen to billions of objects broadcasting data, without the need to establish and maintain network connections (like GSM, Wifi, or Bluetooth). This unique approach in the world of wirelessconnectivity, where there is no signaling overhead, a compact and optimized protocol, and where objectsare not attached to the network. 
 
@@ -25,6 +25,12 @@ The Pycom board are individuals who in one way or another help us get to where w
 The IBM Cloud has been built to help you solve problems and advance opportunities in a world flush with data. Whether it’s data you possess, data outside your firewall, or data that’s coming, the IBM Cloud helps you protect it, move it, integrate it and unlock intelligence from it — giving you what it takes to prevail in a competitive market.
 
 ![IBMimg](http://easynube.co.uk/wp-content/uploads/2016/12/Bluemix-logo.png)
+
+# Particle
+
+Particle Industries, Inc. provides a suite of hardware and software tools to help prototype, scale, and manage Internet of things products. It offers Photon, a Wi-Fi development kit for creating connected projects and products for the Internet of things.
+
+![Particleimg](https://s3.amazonaws.com/staging-www.spark.io/images/mvno-72675a7f.png)
 
 # References:
 
